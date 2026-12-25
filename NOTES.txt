@@ -1,0 +1,16 @@
+﻿DEEJABLE   •   NOTES DE MODIFICATION
+
+Ce que j’ai changé
+
+Fichiers concernés
+
+Ce que je veux obtenir
+
+Si un problème apparaît, comment le reproduire
+
+Message d’erreur éventuel, sans données personnelles
+
+Système et navigateur ou DAW utilisés
+
+Version souhaitée après correction (EXE Windows, webapp ou les deux)
+

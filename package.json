@@ -1,0 +1,35 @@
+{
+  "name": "deejable-private",
+  "version": "0.3.0",
+  "description": "Sources privées de DeeJable 0.3 pour navigateur et Windows x64",
+  "scripts": {
+    "start": "node scripts/apercu.cjs --ouvrir",
+    "dev": "node scripts/apercu.cjs",
+    "test": "node tests/verification.cjs && node tests/test-core.cjs",
+    "web": "node scripts/web.cjs",
+    "retour": "node scripts/retour.cjs",
+    "moteur": "node scripts/moteur.cjs",
+    "win": "node scripts/windows.cjs",
+    "package:win": "npm run win"
+  },
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@audio/neural-separate": "^0.7.1",
+    "@breezystack/lamejs": "^1.2.7",
+    "@electron/asar": "^4.3.4",
+    "electron": "^45.8.2",
+    "esbuild": "^0.28.2",
+    "onnxruntime-node": "^1.23.2",
+    "onnxruntime-web": "^1.23.2"
+  },
+  "devDependencies": {
+    "png-to-ico": "^3.0.2",
+    "resedit": "^3.1.1",
+    "pe-library": "2.0.3"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  }
+}

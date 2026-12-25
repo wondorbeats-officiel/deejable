@@ -1,0 +1,46 @@
+﻿DeeJable 0.3   •   Studio privé d’acapellas   •   Windows x64
+
+DÉMARRAGE
+
+Décompressez l’intégralité du ZIP dans un dossier local. Gardez l’exécutable avec ses dossiers resources et locales. Ouvrez DeeJable.exe. Cette version pilote n’a pas de signature numérique de l’éditeur. Si les règles de votre appareil empêchent l’ouverture, utilisez la version web privée sans désactiver les protections de votre ordinateur.
+
+Le moteur IA et les encodeurs sont inclus. Aucun environnement Python ou Node.js à installer. Aucun morceau tiers n’est fourni.
+
+EXPLORER
+
+Saisissez un titre ou un artiste et sélectionnez Titres ou Albums. Le pays choisi détermine le catalogue Apple consulté. Pour une vidéo YouTube publique, collez son lien. Seule sa fiche est consultée. Les raccourcis vers les autres plateformes ouvrent une recherche dans le navigateur. Aucun extrait ni flux audio distant n’est téléchargé. Les recherches nécessitent une connexion et les résultats peuvent varier selon le pays.
+
+Sélectionnez Associer pour reprendre les informations d’un titre sur un fichier que vous êtes autorisé à traiter. Pour un album, utilisez Voir les titres, puis Associer les fichiers. Vérifiez la correspondance proposée pour chaque fichier et corrigez-la au besoin. Les fiches du catalogue peuvent remplacer les balises correspondantes du fichier. Vérifiez les crédits, notamment les chaînes YouTube qui ne sont pas toujours les artistes.
+
+Vous pouvez également indexer un dossier depuis Explorer ou sélectionner plusieurs fichiers dans Mes fichiers. Les noms et chemins des fichiers restent en mémoire le temps de cette session. Recherchez un fichier ou un sous-dossier dans Mes fichiers. Vider l’index efface uniquement cet index. Les pistes déjà traitées restent en bibliothèque.
+
+Pour vos propres vidéos, ouvrez Mes vidéos YouTube et choisissez YouTube Studio ou Google Takeout. Décompressez les archives puis importez vos MP4 ou WebM si leurs codecs sont compatibles.
+
+DE L’ALBUM AU DAW
+
+1. Importez vos WAV et MP3 par glisser-déposer ou avec « Importer ». Sélectionnez les pistes d’un album en une fois. Laissez le champ artiste vide pour reprendre les informations du fichier ou un nom du type « Artiste - Titre ». Renseignez l’album si nécessaire.
+2. Vérifiez les droits sur toutes les pistes. Choisissez « IA locale · standard » pour la séparation normale, ou « IA locale · haute précision » pour analyser davantage de segments superposés. Le deuxième mode prend plus de temps. Une piste vocale déjà séparée peut être importée sans nouvelle isolation. Le filtre rapide convient aux mixages stéréo avec une voix centrale.
+3. Laissez le traitement se terminer. Écoutez le résultat. Une séparation automatique peut laisser des instruments ou atténuer une voix. Vérifiez les BPM et les tonalités. Les données reconnues ont priorité sur les estimations. Les extraits de moins de huit secondes sans balises sont à renseigner à la main.
+4. Cliquez sur les trois points d’une piste, puis « Modifier les métadonnées ». Le code Camelot suit la tonalité. Dépliez « Autres métadonnées » pour l’album, le genre, le compositeur, l’ISRC et d’autres champs. Un changement s’applique aux prochains exports, sans modifier les originaux.
+5. Choisissez le format au-dessus du tableau. Privilégiez le WAV pour le montage à l’échantillon près. Le MP3 est un format compressé et peut introduire un décalage au décodage. La fréquence de sortie est de 44,1 kHz. Un fichier converti d’un format avec pertes ne retrouve pas les détails perdus.
+6. Glissez la poignée du lecteur sur une piste audio de votre logiciel. Pour plusieurs titres, cochez-les puis cliquez sur « DAW ». Attendez la préparation puis déplacez le groupe avec la poignée. Une copie est enregistrée dans votre dossier Musique, sous DeeJable. Les fichiers existants sont conservés. Certains logiciels n’acceptent qu’un transfert à la fois ou ignorent certaines métadonnées.
+7. Si le dépôt échoue, exportez avec l’icône de téléchargement, puis déposez le fichier depuis l’Explorateur Windows. Les lots et le choix « WAV + MP3 » produisent un ZIP à décompresser. Les noms comprennent les données musicales, même lorsque le DAW ne lit pas tous les champs du fichier.
+
+Les WAV transportent des champs RIFF INFO et ID3v2.4. Les MP3 utilisent ID3v2.4. Le code Camelot est un champ personnalisé. Les autres balises prises en charge incluent le titre, l’artiste, l’album, le BPM, la tonalité, l’artiste de l’album, la date, les numéros de piste et de disque, le genre, l’auteur des paroles, le compositeur, le remixeur, l’éditeur, l’ISRC, le copyright et un commentaire. Les pochettes intégrées JPEG et PNG de petite taille peuvent être reprises. Les formats propriétaires des logiciels DJ, leurs grilles et leurs points cue ne sont pas transférés.
+
+FICHIERS ET QUOTAS
+
+Les imports et traitements sont locaux. La bibliothèque du bureau est distincte de celle du site. Exportez vos résultats et gardez les originaux. Ne déplacez pas le dossier Musique / DeeJable tant que vos projets y font référence. Les copies destinées au DAW et les téléchargements restent sur le disque après suppression d’une piste dans l’app.
+
+Limites du pilote par piste de 300 Mo et de 0,25 à 900 secondes. Pour les lots supérieurs à 4 Go, divisez la sélection. La vitesse dépend du processeur et de la mémoire disponibles. Les simulations Découverte, Créateur et Studio autorisent 10, 100 et 500 imports réussis par mois civil local. Aucun abonnement payant n’est activé.
+
+DROITS D’UTILISATION
+
+Usage privé pour les fichiers dont vous détenez les droits nécessaires à la copie, à la séparation et à l’adaptation. L’utilisateur doit vérifier ses licences sur les enregistrements et les œuvres, y compris les interprétations et les paroles. Ne redistribuez pas les voix. L’utilisation de DeeJable ne confère aucun droit de publication ou d’exploitation sur la musique. Les conditions détaillées figurent dans « Droits d’auteur ».
+
+DeeJable est une version d’évaluation propriétaire. Elle est fournie au destinataire pour ses essais et n’accorde aucune licence de redistribution du produit à des tiers. Les composants tiers conservent leurs licences respectives et tous les droits y afférents. Les restrictions propres à DeeJable ne limitent pas les droits prévus par ces licences, notamment pour remplacer la bibliothèque LGPL ou déboguer les modifications qui lui sont apportées.
+
+Moteur SCNet par starrytong, version ONNX par AudioJS, exécutée avec ONNX Runtime. Modèle issu de https://huggingface.co/audiojs/scnet
+Encodeur MP3 distinct et remplaçable dans resources/lamejs.js, @breezystack/lamejs 1.2.7 sous LGPL v3. Sources disponibles sur https://github.com/shijinyu/lamejs et informations sur https://lame.sourceforge.io/
+Consultez resources/Licences, LICENSE et LICENSES.chromium.html pour les mentions et licences tierces.
+

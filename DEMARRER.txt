@@ -1,0 +1,42 @@
+﻿DEEJABLE    /    SOURCES PRIVÉES    /    VERSION 0.3
+
+PREMIER ESSAI SOUS WINDOWS
+
+1. Décompresse toute l’archive. Garde le ZIP original en sauvegarde.
+2. Installe Node.js 24 ou plus récent si besoin depuis https://nodejs.org/fr/
+3. Double-clique sur 01-Apercu.cmd. Laisse la fenêtre ouverte.
+   Si le navigateur ne démarre pas, copie l’adresse affichée dans la fenêtre.
+4. Dans un éditeur de texte comme VS Code, ouvre le dossier DeeJable-Sources.
+   Dans app, ouvre reglages.js. Remplace par exemple « Quel son cherches-tu ? »
+   par « Quelle voix veux-tu isoler ? ». Garde les guillemets et la virgule.
+5. Enregistre avec Ctrl + S. Dans le navigateur, actualise avec Ctrl + R.
+   Avant d’actualiser, laisse les traitements audio se terminer.
+   Pour arrêter l’aperçu, appuie sur Ctrl + C dans la fenêtre de commandes.
+
+L’aperçu local est indépendant du site en ligne. Les pistes de ton autre
+bibliothèque restent dans leur application. Pour une simple modification
+de texte ou de couleur, tu peux également m’envoyer tes changements sans
+installer Node.js.
+
+ME RENVOYER TA VERSION
+
+Décris tes changements et les erreurs éventuelles dans NOTES.txt.
+Lance 02-Preparer-retour.cmd puis ouvre le dossier sorties.
+Vérifie le contenu du ZIP DeeJable-Sources daté et joins-le à ta conversation.
+Ce script fonctionne même si ta dernière modification empêche l’app de démarrer.
+Il n’envoie rien automatiquement. Ne joins aucun mot de passe ni clé de service.
+Si tu as créé de nouveaux dossiers ou formats, vérifie qu’ils figurent dans le ZIP.
+
+Sans Node.js, compresse manuellement le dossier modifié en excluant node_modules
+et sorties. Évite d’ajouter des fichiers audio privés au projet.
+
+POUR CRÉER UNE VERSION TOI-MÊME
+
+03-Creer-webapp.cmd  crée un dossier web et un ZIP pour un hébergeur.
+04-Creer-Windows.cmd  prépare un dossier portable avec DeeJable.exe.
+Cette dernière commande utilise Internet pour récupérer les dépendances.
+Laisse le programme avec les autres fichiers de son dossier.
+Les résultats se trouvent dans sorties. Aucune commande ne publie le projet.
+
+Consulte README.md pour savoir où modifier chaque fonctionnalité et comment lancer
+les tests. LISEZ-MOI.txt décrit l’utilisation du lecteur et de la séparation audio.

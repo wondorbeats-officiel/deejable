@@ -1,0 +1,11 @@
+node_modules/
+sorties/
+.env
+.env.*
+*.log
+*.zip
+*.pfx
+*.pem
+*.key
+.DS_Store
+Thumbs.db
